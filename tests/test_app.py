@@ -59,6 +59,7 @@ def test_valid_city(mock_get):
     assert response.status_code == 200
     assert b"Boston, United States" in response.data
     assert b"45&deg;F" in response.data
+    assert b"7.2&deg;C" in response.data
     assert b"Humidity: 60%" in response.data
     assert b"2026-12-14" in response.data
     assert b"High: 52&deg;F" in response.data
